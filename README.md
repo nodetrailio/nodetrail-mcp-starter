@@ -2,9 +2,7 @@
 
 Developer starter for Nodetrail's remote MCP server and the $0.03 USDC x402 AI Agent Firewall.
 
-Scan first. Ape different.™
-
-Nodetrail Labs. Scout AI is the public mascot.
+Nodetrail Labs.
 
 This repo is a local starter. It does not hold keys or funds. The example scripts only read public endpoints. They do not pay, sign, or submit a payment.
 
