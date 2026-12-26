@@ -118,9 +118,10 @@ npm run test:firewall
 
 `examples/mcp_scan.py` calls `tools/list` and `nodetrail_info`.
 
-## Teams
+## For Teams & Launchpads
 
-Team setup and managed API details: https://nodetrail.io/pricing/#teams
+Team Setup Sprint $499 · Managed Team API & Alerts $199/mo · Custom Integration: https://nodetrail.io/pricing/#teams
+Daily Receipt Board with live Solana and Base token facts: https://nodetrail.io/receipts/
 
 ## Contact
 
