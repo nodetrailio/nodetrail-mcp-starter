@@ -1,0 +1,15 @@
+{
+  "name": "nodetrail-mcp-starter",
+  "version": "1.0.0",
+  "description": "Starter examples for the Nodetrail MCP server and the $0.03 USDC x402 AI Agent Firewall.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test:mcp": "node examples/mcp-scan.mjs",
+    "test:firewall": "node examples/x402-firewall-check.mjs"
+  }
+}
