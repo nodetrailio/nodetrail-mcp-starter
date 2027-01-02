@@ -1,0 +1,5 @@
+{ "name": "@nodetrail/x402-core", "version": "0.1.0", "type": "module", "private": true,
+  "description": "Shared x402 v2 client core for the Nodetrail plugin pack.",
+  "exports": { ".": "./index.ts" },
+  "peerDependencies": { "@x402/fetch": "^2.0.0" },
+  "peerDependenciesMeta": { "@x402/fetch": { "optional": true } } }

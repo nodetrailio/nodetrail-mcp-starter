@@ -1,0 +1,3 @@
+{ "name": "@nodetrail/goat-plugin", "version": "0.1.0", "private": true, "type": "module",
+  "description": "GOAT SDK plugin for the Nodetrail paid x402 API.", "main": "src/index.ts",
+  "peerDependencies": { "@goat-sdk/core": ">=0.4", "zod": "^3" } }
