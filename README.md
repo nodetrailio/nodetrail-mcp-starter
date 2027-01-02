@@ -93,6 +93,19 @@ Pass a token with `?chain=solana&address=<mint>` when you want the quote tied to
 
 The firewall result is facts only: quick token scan facts, the Scout AI Metadata Firewall result, and a Drift Check baseline.
 
+## One-line pre-trade check
+
+Bots that want the check without the HTTP plumbing use the thin wrapper in `plugins/pretrade/`:
+
+```ts
+import { createNodetrail } from "@nodetrail/pretrade";
+
+const nodetrail = createNodetrail({ signer });
+const check = await nodetrail.preTrade({ token, wallet });
+```
+
+One line runs the Pre-Trade Bundle ($0.05: quick token scan, AI Agent Firewall result, Payee Check on the receiving wallet) and returns the parsed result plus its audit receipt. The Trio + Pre-Trade Bundle ($0.08) is `nodetrail.trioPreTrade({ token, wallet, payee })`. The wrapper reuses the core client's payment flow (402 quote, your signer, retry with `PAYMENT-SIGNATURE`); it holds no keys and hardcodes no amount or pay-to. A trading-bot skeleton that gates its swap step on the check, and an MCP config snippet for the hosted server, are in `plugins/pretrade/examples/`.
+
 ## Run the examples
 
 Node 18+ and Python 3, with no added packages:
@@ -100,6 +113,7 @@ Node 18+ and Python 3, with no added packages:
 ```bash
 node examples/mcp-scan.mjs
 node examples/x402-firewall-check.mjs
+node --import ./plugins/pretrade/bootstrap.mjs plugins/pretrade/examples/trading-bot.mjs
 python3 examples/mcp_scan.py
 ```
 

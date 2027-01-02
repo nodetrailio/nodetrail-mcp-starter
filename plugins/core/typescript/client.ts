@@ -50,6 +50,7 @@ export class NodetrailClient {
   firewall(p: {address:string; chain:string}) { return this.call(ROUTES.firewall, p); }
   driftCheck(p: {address:string; chain:string; baseline_hash:string}) { return this.call(ROUTES.drift, p); }
   preTrade(p: {address:string; chain:string; payee:string}) { return this.call(ROUTES.preTrade, p); }
+  trioPreTrade(p: {address:string; wallet:string; payee:string; chain?:string}) { return this.call(ROUTES.trioPreTrade, p); }
   /**
    * Swap support is a preflight check plus a link to finish on nodetrail.io.
    * DEFAULT BEHAVIOR: run the pre-trade check first, always.

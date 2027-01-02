@@ -10,6 +10,7 @@
   },
   "scripts": {
     "test:mcp": "node examples/mcp-scan.mjs",
-    "test:firewall": "node examples/x402-firewall-check.mjs"
+    "test:firewall": "node examples/x402-firewall-check.mjs",
+    "test:pretrade": "npm --prefix plugins/pretrade test"
   }
 }
