@@ -53,8 +53,8 @@ console.log('initialize HTTP', init.status, 'server', server.name, server.versio
 
 const listed = await rpc(2, 'tools/list', {});
 const tools = listed.body.result?.tools;
-if (!Array.isArray(tools) || tools.length !== 10) {
-  throw new Error('expected 10 tools, got ' + (Array.isArray(tools) ? tools.length : 'none'));
+if (!Array.isArray(tools) || tools.length !== 13) {
+  throw new Error('expected 13 tools, got ' + (Array.isArray(tools) ? tools.length : 'none'));
 }
 console.log('tools/list HTTP', listed.status, 'count', tools.length);
 for (const tool of tools) {
