@@ -1,0 +1,1 @@
+{"description":"One-line Nodetrail pre-trade check for bots: reads the x402 quote, signs with your signer, retries, returns the result and its audit receipt.","main":"src/index.ts","name":"@nodetrail/pretrade","private":true,"scripts":{"test":"node --import ./bootstrap.mjs --test test/pretrade.test.mjs"},"type":"module","version":"0.1.0"}

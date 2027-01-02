@@ -27,6 +27,7 @@ The swap tool in each integration is described only as a **preflight check plus 
 | `goat/` | GOAT SDK plugin class (`PluginBase`) registering one tool per check. |
 | `langchain/` | LangChain `StructuredTool` set (Python), on the Python core. |
 | `vercel-ai/` | Vercel AI SDK `tool()` set (TypeScript), on the TypeScript core. |
+| `pretrade/` | One-line pre-trade wrapper (TypeScript), on the TypeScript core: `nodetrail.preTrade({ token, wallet })` and the $0.08 trio bundle, returning the result plus its audit receipt. |
 | `mcp-config/` | MCP install configs for Claude Desktop, Cursor and Windsurf, pointing at `https://nodetrail.io/mcp`. |
 
 ## Tools exposed
@@ -49,6 +50,7 @@ Prices are per delivered call, in USDC via x402. The amount charged is the amoun
 | `GET /api/x402/v1/firewall` | $0.03 |
 | `GET /api/x402/v1/drift` | $0.01 |
 | `GET /api/x402/v1/pre-trade` | $0.05 |
+| `GET /api/x402/v1/scan/trio-pre-trade` | $0.08 |
 | `GET /api/x402/v1/info` | No charge |
 
 Route inputs and outputs: see https://nodetrail.io/llms.txt and each folder's README. Note the scan family uses the `/scan/` paths shown above.

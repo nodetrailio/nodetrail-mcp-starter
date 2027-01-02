@@ -15,6 +15,7 @@ export const ROUTES: Record<string, RouteDef> = {
   firewall:    { path: "/api/x402/v1/firewall", priceUsd: "0.03", params: ["address","chain"], description: "AI Agent Firewall: token facts, metadata firewall result, drift baseline." },
   drift:       { path: "/api/x402/v1/drift", priceUsd: "0.01", params: ["address","chain","baseline_hash"], description: "Drift check against an earlier scan baseline." },
   preTrade:    { path: "/api/x402/v1/pre-trade", priceUsd: "0.05", params: ["address","chain","payee"], description: "Pre-trade bundle: token scan + firewall + payee check, one payment." },
+  trioPreTrade:{ path: "/api/x402/v1/scan/trio-pre-trade", priceUsd: "0.08", params: ["address","wallet","payee","chain?"], description: "Trio + pre-trade bundle: token, wallet and deep scans plus firewall and payee check, one payment." },
 };
 export function buildUrl(route: RouteDef, params: Record<string,string|undefined>): string {
   const u = new URL(BASE_URL + route.path);
