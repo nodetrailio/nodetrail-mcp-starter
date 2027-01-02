@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nodetrail": {
+      "serverUrl": "https://nodetrail.io/mcp"
+    }
+  }
+}

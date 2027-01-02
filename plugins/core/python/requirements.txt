@@ -1,0 +1,2 @@
+httpx>=0.27
+# Optional, to back the payment signer: x402>=2,<3

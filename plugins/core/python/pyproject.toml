@@ -1,0 +1,9 @@
+[project]
+name = "nodetrail-x402"
+version = "0.1.0"
+description = "Shared x402 v2 client core for the Nodetrail plugin pack (Python)."
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
